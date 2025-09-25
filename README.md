@@ -1,2 +1,0 @@
-# NameYouRepositorySomethingUsefulLikeQueenBeeOrSomethingLikeThat
-A beego project.
